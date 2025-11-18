@@ -15,6 +15,14 @@ EXPOSE 85
 
 
 
+
+
+
+
+
+
+
+
 #FROM node:gallium-alpine3.18 as build
 #WORKDIR /app
 #COPY package.json .
